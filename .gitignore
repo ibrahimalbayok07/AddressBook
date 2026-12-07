@@ -1,0 +1,11 @@
+# Compiled files
+*.class
+out/
+bin/
+build/
+
+# IDE files
+nbproject/private/
+.idea/
+*.iml
+.vscode/
